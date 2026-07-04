@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>Impressum – Hieronymus Hoyles</title>
+  <meta name="description" content="Impressum und rechtliche Angaben gemäß § 5 DDG von Hieronymus Hoyles." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #14110f;
+      --muted: #6b6560;
+      --line: #e7e3df;
+      --accent: #14110f;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14110f;
+        --fg: #f2efeb;
+        --muted: #a49e97;
+        --line: #2a2724;
+        --accent: #f2efeb;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 88px 24px 96px;
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      font-size: 12px;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 500;
+      font-size: 34px;
+      letter-spacing: -0.01em;
+      margin: 0 0 40px;
+      line-height: 1.15;
+    }
+    h2 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      font-weight: 600;
+      margin: 40px 0 10px;
+    }
+    p { margin: 0 0 6px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    .block { margin-bottom: 8px; }
+    .divider { height: 1px; background: var(--line); border: 0; margin: 44px 0; }
+    .fine {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .fine h2 { margin-top: 34px; }
+    footer {
+      margin-top: 56px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="eyebrow">Rechtliche Angaben</p>
+    <h1>Impressum</h1>
+
+    <h2>Angaben gemäß § 5 DDG</h2>
+    <div class="block">
+      <p>Hieronymus Hoyles</p>
+      <p>Rückertstraße 2</p>
+      <p>50935 Köln</p>
+      <p>Deutschland</p>
+    </div>
+
+    <h2>Kontakt</h2>
+    <div class="block">
+      <p>E-Mail: <a href="mailto:hieronymushoyles@gmail.com">hieronymushoyles@gmail.com</a></p>
+      <p class="fine">Anfragen werden zeitnah per E-Mail beantwortet und ermöglichen so eine
+        schnelle und unmittelbare Kontaktaufnahme.</p>
+    </div>
+
+    <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+    <div class="block">
+      <p>Hieronymus Hoyles</p>
+      <p>Rückertstraße 2, 50935 Köln, Deutschland</p>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="fine">
+      <h2>Verbraucherstreitbeilegung / Universalschlichtungsstelle</h2>
+      <p>Ich bin nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
+        Verbraucherschlichtungsstelle teilzunehmen.</p>
+
+      <h2>Haftung für Inhalte</h2>
+      <p>Als Diensteanbieter bin ich gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten
+        nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG bin ich als
+        Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde
+        Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige
+        Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von
+        Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt.</p>
+
+      <h2>Haftung für Links</h2>
+      <p>Mein Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte ich keinen
+        Einfluss habe. Deshalb kann ich für diese fremden Inhalte auch keine Gewähr übernehmen.
+        Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der
+        Seiten verantwortlich. Bei Bekanntwerden von Rechtsverletzungen werde ich derartige Links
+        umgehend entfernen.</p>
+
+      <h2>Urheberrecht</h2>
+      <p>Die durch mich erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen
+        Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung
+        außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des
+        jeweiligen Autors bzw. Erstellers.</p>
+    </div>
+
+    <footer>
+      © <span id="year">2026</span> Hieronymus Hoyles · Köln
+    </footer>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
